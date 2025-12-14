@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "nom": "kabbaj",
+        "prenom": "mohamed",
+        "classe": "101"
+    },
+    {
+        "id": 2,
+        "nom": "kaab",
+        "prenom": "med",
+        "classe": "102"
+    }
+]
